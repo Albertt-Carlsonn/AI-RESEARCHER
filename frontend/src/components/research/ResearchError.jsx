@@ -1,0 +1,4 @@
+import { MessageCircleQuestion, SearchX, CircleAlert } from 'lucide-react';
+import { ERRORS } from '../../constants/research';
+import Button from '../ui/Button';
+export default function ResearchError({ status, message, onEdit, onNew }) { const Icon = status === 'invalid_topic' ? MessageCircleQuestion : status === 'no_results' ? SearchX : CircleAlert; return <div role="alert" className="flex flex-col gap-4 sm:flex-row"><div className="self-start rounded-xl bg-indigo-50 p-3 text-accent dark:bg-[#242B48]"><Icon size={23}/></div><div className="min-w-0"><h3 className="text-lg font-semibold">{ERRORS[status].title}</h3><p className="mt-2 text-sm leading-relaxed text-slate-600 dark:text-slate-300">{message}</p><div className="mt-5 flex flex-wrap gap-3"><Button onClick={onEdit}>{status === 'error' ? 'Try again' : 'Edit research topic'}</Button><Button variant="secondary" onClick={onNew}>Start new research</Button></div></div></div>; }

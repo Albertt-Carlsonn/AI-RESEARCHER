@@ -1,0 +1,19 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+@theme { --color-accent: #6366f1; }
+:root { font-family: Inter, ui-sans-serif, system-ui, sans-serif; }
+body { margin: 0; }
+button:not(:disabled) { cursor: pointer; }
+button:focus-visible, a:focus-visible { outline: 2px solid #818cf8; outline-offset: 3px; }
+.report { overflow-wrap: anywhere; }
+.report h1 { font-size: 1.8rem; font-weight: 700; margin-bottom: 1.25rem; }
+.report h2 { font-size: 1.25rem; font-weight: 600; margin: 1.5rem 0 .75rem; }
+.report h3 { font-size: 1.1rem; font-weight: 600; margin: 1rem 0 .5rem; }
+.report p, .report ul, .report ol { margin-bottom: 1rem; }
+.report ul { list-style: disc; padding-left: 1.5rem; }
+.report ol { list-style: decimal; padding-left: 1.5rem; }
+.report a { color: #6366f1; text-decoration: underline; }
+.dark .report a { color: #a5b4fc; }
+.report pre { overflow-x: auto; padding: 1rem; background: #64748b18; border-radius: .5rem; }
+.report table { display: block; overflow-x: auto; border-collapse: collapse; margin-bottom: 1rem; }
+.report td, .report th { border: 1px solid #94a3b866; padding: .5rem; }

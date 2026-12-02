@@ -1,0 +1,3 @@
+import { Plus } from 'lucide-react';
+import Button from '../ui/Button';
+export default function ResearchFollowUp({ visible, onNew, onDismiss }) { return visible ? <div className="mt-3 border-t border-slate-200 pt-6 dark:border-[#293247]"><p className="text-[15px]">Your research is complete! Would you like to start a new research topic?</p><div className="mt-4 flex flex-wrap gap-3"><Button onClick={onNew}><Plus size={17}/>Start new research</Button><Button variant="secondary" onClick={onDismiss}>No, thanks</Button></div></div> : <p className="text-sm text-slate-500 dark:text-slate-400">Feel free to start another research whenever you're ready.</p>; }
