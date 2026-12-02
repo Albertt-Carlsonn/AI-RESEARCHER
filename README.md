@@ -21,6 +21,14 @@ flowchart TD
     E -.-> H[Markdown-to-PDF MCP]
 ```
 
+## Screenshots
+<img width="1917" height="908" alt="Screenshot 2026-12-02 162749" src="https://github.com/user-attachments/assets/27f887f5-7bae-4781-924f-a9c54c2c45e0" />
+<img width="1917" height="910" alt="Screenshot 2026-12-02 162955" src="https://github.com/user-attachments/assets/34b16c08-9886-4b1d-b59d-5f3ea15dda14" />
+<img width="1917" height="908" alt="Screenshot 2026-12-02 163013" src="https://github.com/user-attachments/assets/917ffc96-d67e-42d2-98de-d8e7a9f6dc75" />
+<img width="1917" height="908" alt="Screenshot 2026-12-02 163039" src="https://github.com/user-attachments/assets/3f10b227-b14b-4c6f-ba74-900ad2c0e06c" />
+
+
+
 ## Technologies Used
 
 - Python, LangChain, LangGraph, MCP
